@@ -20,7 +20,7 @@ spec:
         - name: ghcr-secret
       containers:
         - name: frontend
-          image: ghcr.io/fida-ghourabi/bank-complaint-management-frontend:a7f508912f308420bd770f8adc6267485ec863f0
+          image: ghcr.io/fida-ghourabi/bank-complaint-management-frontend:c8ed947c29397d91bdcba525fb46ada59d9fe0d6
           imagePullPolicy: IfNotPresent
 
           securityContext:
